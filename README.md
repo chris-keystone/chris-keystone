@@ -1,19 +1,18 @@
 # Chris O'Keefe
 
-AI Product Engineer. Applied AI, data pipelines and customer-facing delivery. St. Louis.
+### I find what slows your work down and build the fix.
 
-My name is Chris O'Keefe. Over the past two years I have architected and maintained a real estate data platform — ingesting public records into a central Postgres/PostGIS database that powers three live web applications and a custom CRM. I built it by directing AI coding agents through a ticket-and-review workflow I designed for precision and reliability. My background in direct sales (top-5 representative at AT&T, licensed Realtor) is why I'd rather work directly with the person who owns the problem than build from assumptions. I'm looking to join an engineering team that builds production systems, and to keep learning new domains.
+Custom software and tools for small businesses. Scoped with you, built to last, and maintained after launch.
 
-**Stack:** Python · FastAPI · TypeScript · Next.js · Postgres/PostGIS · Supabase · Firestore · GCP Cloud Run · Vercel · GitHub Actions · Claude Code, Codex
+**Software I've built**
 
-Postgres/PostGIS on Supabase in production since October 2026 (26 migrations, operator and public schemas).
+- **Property walkthrough.** A phone app that turns a property walk into a repair report, sorted by room, sent as a PDF.
+- **Keystone data platform.** St. Louis City and County public records matched to every parcel, on a map.
 
-## Selected work
+Both are written up at [keystonecollective.io/work](https://keystonecollective.io/work). The code is private.
 
-- [Keystone data platform](https://keystonecollective.io/work)
-- [STL Property Review](https://keystonecollective.io/work)
-- [Lead engine](https://keystonecollective.io/work)
+**How I work:** questions first, a written scope, a review of every change, automated tests, and I maintain what I build. I use modern AI tools to move faster.
 
-The code is private. I'm happy to walk through it on a call.
+**Tools:** Python, TypeScript, Postgres/PostGIS, Next.js, data pipelines.
 
-chris@keystonecollective.io · [LinkedIn](https://linkedin.com/in/chrisokeefe-ai) · [keystonecollective.io](https://keystonecollective.io)
+[keystonecollective.io](https://keystonecollective.io) · [Book a call](https://keystonecollective.io/#contact)
